@@ -58,8 +58,7 @@ console.log(gautam.getCurrentStatus());
 <!--START_SECTION:waka-->
 
 ```txt
-Other   20 mins               ███████████████▓░░░░░░░░░   63.32 %
-JSON    11 mins               █████████▒░░░░░░░░░░░░░░░   36.68 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
