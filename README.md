@@ -58,7 +58,10 @@ console.log(gautam.getCurrentStatus());
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Bash         41 mins               ██████████████████████▓░░   91.31 %
+JSON         2 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 %
+TypeScript   1 min                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 %
+JavaScript   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.68 %
 ```
 
 <!--END_SECTION:waka-->
