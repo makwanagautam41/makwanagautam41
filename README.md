@@ -58,11 +58,11 @@ console.log(gautam.getCurrentStatus());
 <!--START_SECTION:waka-->
 
 ```txt
-Bash         41 mins               █████████████▓░░░░░░░░░░░   54.44 %
-Other        31 mins               ██████████░░░░░░░░░░░░░░░   40.39 %
-JSON         2 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.63 %
-TypeScript   1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.14 %
-JavaScript   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 %
+YAML         1 hr 12 mins          ██████████░░░░░░░░░░░░░░░   39.80 %
+Bash         44 mins               ██████░░░░░░░░░░░░░░░░░░░   24.49 %
+Other        31 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.08 %
+Terraform    9 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.21 %
+Git Config   8 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.91 %
 ```
 
 <!--END_SECTION:waka-->
