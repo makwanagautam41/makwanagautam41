@@ -58,11 +58,11 @@ console.log(gautam.getCurrentStatus());
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   2 hrs 30 mins         ███████▒░░░░░░░░░░░░░░░░░   29.67 %
-JSON         1 hr 31 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.15 %
-Bash         1 hr 13 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.50 %
-SQL          55 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.92 %
-JavaScript   54 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.73 %
+TypeScript   2 hrs 24 mins         ██████████▓░░░░░░░░░░░░░░   42.02 %
+JSON         1 hr 31 mins          ██████▓░░░░░░░░░░░░░░░░░░   26.76 %
+JavaScript   54 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.83 %
+Bash         38 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   11.24 %
+Git          7 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.22 %
 ```
 
 <!--END_SECTION:waka-->
